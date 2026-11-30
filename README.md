@@ -14,7 +14,7 @@ I'm a first-year CS student majoring in Software Engineering. I love tinkering w
 *   **[Access_rights](https://github.com/Roflostroy/Access_rights)** — interactive `chmod` permission management.
 *   **[Fsearch](https://github.com/Roflostroy/Fsearch)** — convenient file search using `find`.
 
-*   [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Roflostroy&layout=compact&theme=tokyonight&hide=html)](https://github.com/Roflostroy)
+    [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Roflostroy&layout=compact&theme=tokyonight&hide=html)](https://github.com/Roflostroy)
 
 ### 💻 My Tech Stack
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
