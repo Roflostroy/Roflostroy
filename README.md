@@ -1,4 +1,8 @@
-# Hi, I'm Roflostroy 👋
+<p align="center">
+  <a href="https://github.com/Roflostroy">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=500&color=9C27B0&center=true&vCenter=true&lines=Hi,+I'm+Roflostroy;First-year+CS+student;Bash+and+Linux+enjoyer;Building+SWISS+TUI+tool" alt="Typing SVG" />
+  </a>
+</p>
 
 I'm a first-year CS student majoring in Software Engineering. I love tinkering with Linux, writing Bash and Python scripts, and building convenient terminal user interfaces (TUI).
 
@@ -9,6 +13,8 @@ I'm a first-year CS student majoring in Software Engineering. I love tinkering w
 *   **[HexViewer](https://github.com/Roflostroy/HexViewer)** — view files in hex format.
 *   **[Access_rights](https://github.com/Roflostroy/Access_rights)** — interactive `chmod` permission management.
 *   **[Fsearch](https://github.com/Roflostroy/Fsearch)** — convenient file search using `find`.
+
+*   [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Roflostroy&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
 ### 💻 My Tech Stack
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
