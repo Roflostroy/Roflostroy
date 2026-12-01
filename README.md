@@ -11,7 +11,8 @@ I'm a first-year CS student majoring in Software Engineering. I love tinkering w
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Roflostroy/Roflostroy/output/github-snake.svg" />
   <img alt="Snake animation" src="https://raw.githubusercontent.com/Roflostroy/Roflostroy/output/github-snake.svg" />
 </picture>
-###  My Main Project
+
+### My Main Project
 *   **[SWISS](https://github.com/Roflostroy/SWISS)** — a Swiss Army knife for the terminal. Combines file search, a hex viewer, and a permissions manager into a single colorful menu.
 
 ###  Other Utilities
